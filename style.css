@@ -1,0 +1,143 @@
+:root {
+  /* Primary */
+  --color-red: hsl(4, 100%, 67%);
+
+  /* Neutral (blues / grey / white) */
+  --neutral-blue-800: hsl(234, 29%, 20%);
+  --neutral-blue-700: hsl(235, 18%, 26%);
+  --neutral-grey: hsl(0, 0%, 58%);
+  --color-white: hsl(0, 0%, 100%);
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Roboto'. sans-serif;
+  font-weight: 400;
+  margin: 0;
+  background-color: black;
+
+
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 800px;
+  padding: 10px;
+  padding-top: 0;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  margin: 0 auto;
+  background-color: white;
+}
+.illustration-image {
+  width: 320px;
+  height: auto;
+}
+h1 {
+  font-family: sans-serif;
+  color: var(--neutral-blue-800);
+  font-size: 30px;
+  font-weight: 700;
+}
+p {
+  font-weight: 400;
+  font-size: 16px;
+}
+.inline-paragraph {
+  display: flex;
+  gap: 5px;
+}
+.fine-image {
+  width: 10%;
+  max-width: 60px;
+  height: auto;
+  margin-right: 5px;
+}
+.input {
+  border-width: 1px;
+  width: 250px;
+  height: 30px;
+  padding: 10px 0 5px 5px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.subscribe-button {
+  color: white;
+  background-color: var(--neutral-blue-800);
+  width: 260px;
+  height: 56px;
+  cursor: pointer;
+  border-radius: 10px;
+  
+}
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+input::placeholder {
+  color: #afaeb4;
+  opacity: 1;
+}
+.thank-you-state{
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 300px;
+  height: 800px;
+  padding: 10px;
+  padding-top: 0;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  background-color: white;
+}
+.icon-success {
+  margin-left: 0;
+  align-self: flex-start;
+}
+.dismiss-button {
+  color: white;
+  width: 280px;
+  height: 50px;
+  background-color: #222743 ;
+  cursor: pointer;
+}
+.attribution {
+  color: white;
+}
+.email-address{
+  text-align: left; width: 100%; font-weight: 700;
+}
+.error-message{
+display: none;
+margin-bottom: 5px;
+font-weight: 700;
+color: red;
+text-align: right;
+}
+.input.invalid {
+  border: 2px solid red;
+}
+
+@media (min-width: 768px) {
+  .card,
+  .thank-you-state {
+    min-width: 450px;
+    height: auto;
+    padding: 60px 50px;
+  }
+  .email-address{
+    text-align: center;
+  }
+  .card p,h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+  }
+}

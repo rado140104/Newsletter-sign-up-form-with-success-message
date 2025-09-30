@@ -29,4 +29,13 @@ emailInput.addEventListener('keydown', (e) => {
   if (e.key === "Enter") {
     submitEmail();
   }
+
+});
+// kliknutí na dismiss → vrátí původní stránku
+dismissButton.addEventListener('click', () => {
+  thankyoucard.style.display ='none';
+  card.style.display ='flex';
+  emailInput.value = '';
+  emailInput.classList.remove('invalid');
+  errorMessage.style.display = 'none';
 });

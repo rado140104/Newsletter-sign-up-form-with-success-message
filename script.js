@@ -3,6 +3,7 @@ const card = document.querySelector('.card');
 const thankyoucard = document.querySelector('.thank-you-state');
 const emailInput = document.querySelector('.input')
 const errorMessage = document.querySelector('.error-message');
+const dismissButton = document.querySelector ('.dismiss-button');
 
 function submitEmail() {
   const emailValue = emailInput.value.trim();
@@ -39,3 +40,4 @@ dismissButton.addEventListener('click', () => {
   emailInput.classList.remove('invalid');
   errorMessage.style.display = 'none';
 });
+
